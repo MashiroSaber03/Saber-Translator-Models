@@ -1,0 +1,8 @@
+Waifu2x SwinUNet Art/Scan pretrained weights
+Upstream project and author: nagadomi/nunif
+Official archive: https://github.com/nagadomi/nunif/releases/download/0.0.0/waifu2x_pretrained_models_20250502.zip
+Original ZIP member: pretrained_models/swin_unet/art_scan/scale4x.pth
+Checkpoint SHA-256: 492ba5410416851c0525f54be44ede7891e3b1c403e1941c9ce1c472d47eea45
+This package mirrors the original checkpoint without modification.
+Saber-Translator converts the 4x checkpoint to 2x at runtime using the upstream to_2x() implementation.
+See LICENSE.txt for the upstream MIT license.

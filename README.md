@@ -31,6 +31,10 @@ GitHub 的模型目录提供说明及对应 ZIP 的下载链接，二进制 ZIP 
 
 将包内的 Valen 模型目录解压到 Saber 的模型下载目录。首次使用时在模型管理中准备 Valen 独立推理环境。
 
+## 图片超分
+
+- [Waifu2x SwinUNet Art/Scan 2×](models/waifu2x_art_scan/) · [完整 ZIP](https://github.com/MashiroSaber03/Saber-Translator-Models/releases/download/model-files-v2/waifu2x_art_scan.zip) · 15.3 MiB
+
 ## 安装方式
 
 翻译模型的应用内下载支持续传、校验和自动解压。离线安装时，将 ZIP 内的模型目录解压到应用的 `models/`；例如 `manga_ocr/config.json` 应位于 `models/manga_ocr/config.json`。LaMA MPE 与 LiteLaMA 各有一个 ZIP，解压后共享 `models/lama/`，使用不同的权重文件。
